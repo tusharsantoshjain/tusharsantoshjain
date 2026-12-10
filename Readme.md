@@ -48,8 +48,3 @@ I'm a Software Development Engineer 💻, Cloud Enthusiast ☁️ and a Tech Tin
   <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg">
   <img alt="Tushar's GitHub streak" src="./profile/streak.svg">
 </picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg">
-  <img alt="Tushar's contribution snake" src="./profile/snake.svg">
-</picture>

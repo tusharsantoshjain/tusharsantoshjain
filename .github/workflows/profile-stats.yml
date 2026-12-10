@@ -23,22 +23,14 @@ jobs:
       - name: Generate streak stats (light)
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&hide_border=true&disable_animations=true
+          options: user=${{ github.repository_owner }}&disable_animations=true
           path: profile/streak.svg
 
       - name: Generate streak stats (dark)
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=github-dark-blue&hide_border=true&disable_animations=true
+          options: user=${{ github.repository_owner }}&theme=dark&disable_animations=true
           path: profile/streak-dark.svg
-
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/snake.svg
-            profile/snake-dark.svg?palette=github-dark
 
       - name: Commit stats
         run: |
